@@ -1,5 +1,20 @@
 {
   "repository": "cqian7145-cyber/global-intelligence",
   "timezone": "Asia/Shanghai",
-  "reports": []
+  "reports": [
+    {
+      "date": "2026-12-24",
+      "report_path": "daily/2026/12/2026-12-24.md",
+      "status": "published",
+      "news_count": 15,
+      "topics": [
+        "ai",
+        "technology",
+        "finance",
+        "macro"
+      ],
+      "summary": "中美贸易休战延期与稀土出口政策成为焦点；美国通胀高于预期，美股反弹而A股科技板块走弱；欧洲工业机器人、触觉感知与具身智能产业动态值得关注。",
+      "source_count": 26
+    }
+  ]
 }
