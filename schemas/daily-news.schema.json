@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/cqian7145-cyber/global-intelligence/blob/main/schemas/daily-news.schema.json",
+  "title": "Global Intelligence Daily Report Metadata",
+  "type": "object",
+  "required": ["date", "timezone", "cutoff_at", "report_path", "status", "topics"],
+  "properties": {
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Report date in Asia/Shanghai."
+    },
+    "timezone": {
+      "const": "Asia/Shanghai"
+    },
+    "cutoff_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "window_start": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "window_end": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "report_path": {
+      "type": "string",
+      "pattern": "^daily/[0-9]{4}/[0-9]{2}/[0-9]{4}-[0-9]{2}-[0-9]{2}\\.md$"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "verified", "published", "retracted"]
+    },
+    "news_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["ai", "technology", "finance", "macro"]
+      },
+      "uniqueItems": true
+    },
+    "summary": {
+      "type": "string"
+    },
+    "source_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "commit_sha": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}
