@@ -2,9 +2,11 @@
 
 全球 AI、科技与金融情报知识库，由 ChatGPT 定时任务生产，由小满 Agent 通过 GitHub MCP 只读消费。
 
+仅生产和归档日报，不生成周报或月报。
+
 ## 目标
 
-- 保存每日全球 AI、科技与金融情报晚报。
+- 保存每日全球 AI、科技与金融情报早报。
 - 保留新闻事件日期、发布时间、事实、数据、分析和原始来源。
 - 支持按日期、主题和关键词检索历史新闻。
 - 为小满 QQ Bot、Dashboard 和后续 RAG 提供统一知识源。
@@ -15,8 +17,6 @@
 global-intelligence/
 ├── README.md
 ├── daily/YYYY/MM/YYYY-MM-DD.md
-├── weekly/YYYY-Www.md
-├── monthly/YYYY-MM.md
 ├── templates/daily.md
 ├── schemas/daily-news.schema.json
 └── indexes/
@@ -28,10 +28,10 @@ global-intelligence/
 ## Daily report contract
 
 - 时区：Asia/Shanghai
-- 目标生成时间：每日 18:00
+- 目标生成时间：每日 08:30
 - 检索窗口：生成时点之前最近 24 小时
 - 主题：人工智能、全球科技、金融与宏观经济
-- 不包含独立的创业机会栏目
+- 包含创业与商业机会栏目
 - 新闻数量：约 12–15 条；质量优先，不足时不凑数
 - 每条新闻必须区分事实、报道、市场预期与分析
 - 每条新闻尽可能提供事件日期、来源名称和可访问原文 URL
