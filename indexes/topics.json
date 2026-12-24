@@ -1,9 +1,269 @@
 {
   "repository": "cqian7145-cyber/global-intelligence",
   "topics": {
-    "ai": [],
-    "technology": [],
-    "finance": [],
-    "macro": []
+    "ai": [
+      {
+        "date": "2026-12-24",
+        "title": "Anthropic据报研究数字钱包抵御量子计算攻击的能力",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "AI、芯片与科技产业",
+        "source_urls": [
+          "https://ca.investing.com/news/economy-news/trump-on-chipexport-controls-pce-data-ahead--whats-moving-markets-5027415"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "欧洲依托工业制造经验竞争AI机器人市场",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "特朗普对新的AI芯片出口管制法案持保留态度",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球战略科技与贸易政策",
+        "source_urls": [
+          "https://uk.marketscreener.com/news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-ce7959dadb8ffe2c"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "英伟达订单取消据报导致二手AI芯片供应增加",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "AI、芯片与科技产业",
+        "source_urls": [
+          "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
+        ]
+      }
+    ],
+    "technology": [
+      {
+        "date": "2026-12-24",
+        "title": "Anthropic据报研究数字钱包抵御量子计算攻击的能力",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "AI、芯片与科技产业",
+        "source_urls": [
+          "https://ca.investing.com/news/economy-news/trump-on-chipexport-controls-pce-data-ahead--whats-moving-markets-5027415"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "ASML警告新出口管制可能加剧全球芯片供应紧张",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "AI、芯片与科技产业",
+        "source_urls": [
+          "https://kuwaittimes.com/uploads/pdf/2026/12/23/kt_pdf-20261223-1.pdf#page=10"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "中国据报考虑扩大稀土出口限制",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球战略科技与贸易政策",
+        "source_urls": [
+          "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "中美同意延长釜山贸易协议六个月",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球战略科技与贸易政策",
+        "source_urls": [
+          "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "意大利BionIT Labs据报获得670万欧元融资",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://theaiinsider.tech/2026/12/23/italys-bionit-labs-raises-e6-7m-in-funding-to-bring-bionic-hand-technology-to-robots/"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "日本DIC投资瑞士触觉机器人创业公司Enact",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://theaiinsider.tech/2026/12/23/dic-invests-in-swiss-startup-enact-that-develops-robots-with-a-sense-of-force-and-touch/"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "欧洲依托工业制造经验竞争AI机器人市场",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "欧洲芯片、机器人和无人机成为年度创业热点",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "创业与风险资本",
+        "source_urls": [
+          "https://sifted.eu/articles/fastest-growing-sectors-2026"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "特朗普对新的AI芯片出口管制法案持保留态度",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球战略科技与贸易政策",
+        "source_urls": [
+          "https://uk.marketscreener.com/news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-ce7959dadb8ffe2c"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "英伟达订单取消据报导致二手AI芯片供应增加",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "AI、芯片与科技产业",
+        "source_urls": [
+          "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "鸿海体系与川崎重工机器人合资项目披露股权结构",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://cmnews.com.tw/article/newsyoudeservetoknow-c246a909-fec5-11f1-83f2-e971a2725556"
+        ]
+      }
+    ],
+    "finance": [
+      {
+        "date": "2026-12-24",
+        "title": "A股科技板块普遍下跌，超过4800只个股收跌",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球金融市场",
+        "source_urls": [
+          "https://www.cls.cn/detail/2570163"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "意大利BionIT Labs据报获得670万欧元融资",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://theaiinsider.tech/2026/12/23/italys-bionit-labs-raises-e6-7m-in-funding-to-bring-bionic-hand-technology-to-robots/"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "日本DIC投资瑞士触觉机器人创业公司Enact",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://theaiinsider.tech/2026/12/23/dic-invests-in-swiss-startup-enact-that-develops-robots-with-a-sense-of-force-and-touch/"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "欧洲芯片、机器人和无人机成为年度创业热点",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "创业与风险资本",
+        "source_urls": [
+          "https://sifted.eu/articles/fastest-growing-sectors-2026"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "美国11月PCE通胀升幅高于市场预期",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球宏观经济",
+        "source_urls": [
+          "https://ca.marketscreener.com/news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-ce7959dadd80fe26",
+          "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "美国第三季度GDP最终数据增长4.3%",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球宏观经济",
+        "source_urls": [
+          "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+          "https://www.bea.gov/data/gdp/gross-domestic-product"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "美股反弹，英伟达上涨4.4%",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球金融市场",
+        "source_urls": [
+          "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
+        ]
+      }
+    ],
+    "macro": [
+      {
+        "date": "2026-12-24",
+        "title": "ASML警告新出口管制可能加剧全球芯片供应紧张",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "AI、芯片与科技产业",
+        "source_urls": [
+          "https://kuwaittimes.com/uploads/pdf/2026/12/23/kt_pdf-20261223-1.pdf#page=10"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "中国据报考虑扩大稀土出口限制",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球战略科技与贸易政策",
+        "source_urls": [
+          "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "中美同意延长釜山贸易协议六个月",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球战略科技与贸易政策",
+        "source_urls": [
+          "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "特朗普对新的AI芯片出口管制法案持保留态度",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球战略科技与贸易政策",
+        "source_urls": [
+          "https://uk.marketscreener.com/news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-ce7959dadb8ffe2c"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "美国11月PCE通胀升幅高于市场预期",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球宏观经济",
+        "source_urls": [
+          "https://ca.marketscreener.com/news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-ce7959dadd80fe26",
+          "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
+        ]
+      },
+      {
+        "date": "2026-12-24",
+        "title": "美国第三季度GDP最终数据增长4.3%",
+        "report_path": "daily/2026/12/2026-12-24.md",
+        "section": "全球宏观经济",
+        "source_urls": [
+          "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
+          "https://www.bea.gov/data/gdp/gross-domestic-product"
+        ]
+      }
+    ]
   }
 }
