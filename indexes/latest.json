@@ -1,8 +1,8 @@
 {
   "repository": "cqian7145-cyber/global-intelligence",
   "timezone": "Asia/Shanghai",
-  "latest_date": null,
-  "report_path": null,
-  "status": "empty",
-  "updated_at": null
+  "latest_date": "2026-12-24",
+  "report_path": "daily/2026/12/2026-12-24.md",
+  "status": "published",
+  "updated_at": "2026-12-24T12:00:00+08:00"
 }
