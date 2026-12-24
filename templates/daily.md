@@ -1,8 +1,8 @@
-# 🌏 小满·全球情报晚报
+# 🌏 全球 AI·科技·金融情报早报
 
 - 报告日期：YYYY-MM-DD
-- 截止时间：YYYY-MM-DD 18:00 Asia/Shanghai
-- 检索窗口：YYYY-MM-DD 18:00 至 YYYY-MM-DD 18:00 Asia/Shanghai
+- 截止时间：YYYY-MM-DD 08:30 Asia/Shanghai
+- 检索窗口：YYYY-MM-DD 08:30 至 YYYY-MM-DD 08:30 Asia/Shanghai
 - 生成状态：draft | verified
 - 新闻条数：N
 
