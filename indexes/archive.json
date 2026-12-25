@@ -3,6 +3,20 @@
   "timezone": "Asia/Shanghai",
   "reports": [
     {
+      "date": "2026-12-25",
+      "report_path": "daily/2026/12/2026-12-25.md",
+      "status": "published",
+      "news_count": 11,
+      "topics": [
+        "ai",
+        "technology",
+        "finance",
+        "macro"
+      ],
+      "summary": "美国AI芯片出口限制、中国AI云增长、机器人商业化、中美经贸安排及全球市场观察。",
+      "source_count": 8
+    },
+    {
       "date": "2026-12-24",
       "report_path": "daily/2026/12/2026-12-24.md",
       "status": "published",
