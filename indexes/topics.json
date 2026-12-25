@@ -37,6 +37,52 @@
         "source_urls": [
           "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market"
         ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "美国拟进一步限制先进AI芯片出口",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "AI大模型与生成式人工智能",
+        "source_urls": [
+          "https://www.reuters.com/video/watch/idRW753824122026RP1/",
+          "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "中国AI云市场同比增长123%",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "AI大模型与生成式人工智能",
+        "source_urls": [
+          "https://www.cnfin.com/yw-lb/detail/20261225/4513706_1.html"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "英特尔争取中国AI芯片订单",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球科技、芯片与互联网",
+        "source_urls": [
+          "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "欧洲依靠工业制造能力参与AI机器人竞争",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "中国人形机器人行业面临商业化考验",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11"
+        ]
       }
     ],
     "technology": [
@@ -138,6 +184,79 @@
         "source_urls": [
           "https://cmnews.com.tw/article/newsyoudeservetoknow-c246a909-fec5-11f1-83f2-e971a2725556"
         ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "美国拟进一步限制先进AI芯片出口",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "AI大模型与生成式人工智能",
+        "source_urls": [
+          "https://www.reuters.com/video/watch/idRW753824122026RP1/",
+          "https://apnews.com/article/315ba62255081296ea4ecfecb404d7b1"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "中国AI云市场同比增长123%",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "AI大模型与生成式人工智能",
+        "source_urls": [
+          "https://www.cnfin.com/yw-lb/detail/20261225/4513706_1.html"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "英特尔争取中国AI芯片订单",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球科技、芯片与互联网",
+        "source_urls": [
+          "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "中国持续扩大未来产业布局",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球科技、芯片与互联网",
+        "source_urls": [
+          "https://www.cnfin.com/yw-lb/detail/20261225/4513706_1.html"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "欧洲依靠工业制造能力参与AI机器人竞争",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23/"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "中国人形机器人行业面临商业化考验",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "机器人与具身智能",
+        "source_urls": [
+          "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "中美经贸联合安排延长六个月",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://www.cnfin.com/yw-lb/detail/20261225/4513706_1.html"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "硅光芯片企业羲禾科技今日上市",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "创业与商业机会",
+        "source_urls": [
+          "https://m.cls.cn/telegraph?id=2493396"
+        ]
       }
     ],
     "finance": [
@@ -205,6 +324,42 @@
         "source_urls": [
           "https://www.reuters.com/business/us-stock-futures-steady-before-inflation-data-ai-worries-focus-2026-12-23/"
         ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "中国央行开展2000亿元MLF操作",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://m.cls.cn/telegraph?id=2493396"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "美国通胀与长期利率维持压力",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "海外机构看好2027年中国股票市场",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://m.cls.cn/telegraph?id=2493396"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "硅光芯片企业羲禾科技今日上市",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "创业与商业机会",
+        "source_urls": [
+          "https://m.cls.cn/telegraph?id=2493396"
+        ]
       }
     ],
     "macro": [
@@ -262,6 +417,42 @@
         "source_urls": [
           "https://apnews.com/article/17a566bf5272a1f013615c61d20430b2",
           "https://www.bea.gov/data/gdp/gross-domestic-product"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "中国持续扩大未来产业布局",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球科技、芯片与互联网",
+        "source_urls": [
+          "https://www.cnfin.com/yw-lb/detail/20261225/4513706_1.html"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "中美经贸联合安排延长六个月",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://www.cnfin.com/yw-lb/detail/20261225/4513706_1.html"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "中国央行开展2000亿元MLF操作",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://m.cls.cn/telegraph?id=2493396"
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "美国通胀与长期利率维持压力",
+        "report_path": "daily/2026/12/2026-12-25.md",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
         ]
       }
     ]
