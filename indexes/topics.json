@@ -83,6 +83,16 @@
         "source_urls": [
           "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11"
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "report_path": "daily/2026/12/2026-12-26.md",
+        "title": "美国拟收紧先进AI芯片出口",
+        "section": "AI大模型与生成式AI",
+        "source_urls": [
+          "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+          "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2"
+        ]
       }
     ],
     "technology": [
@@ -257,6 +267,16 @@
         "source_urls": [
           "https://m.cls.cn/telegraph?id=2493396"
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "report_path": "daily/2026/12/2026-12-26.md",
+        "title": "美国拟收紧先进AI芯片出口",
+        "section": "AI大模型与生成式AI",
+        "source_urls": [
+          "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25/",
+          "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2"
+        ]
       }
     ],
     "finance": [
@@ -360,6 +380,24 @@
         "source_urls": [
           "https://m.cls.cn/telegraph?id=2493396"
         ]
+      },
+      {
+        "date": "2026-12-26",
+        "report_path": "daily/2026/12/2026-12-26.md",
+        "title": "中国央行强调金融市场稳定",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://www.reuters.com/world/chinas-central-bank-vows-maintain-financial-market-stability-2026-12-25/"
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "report_path": "daily/2026/12/2026-12-26.md",
+        "title": "中国财政部门提出扩大2027年支出（原文未核实）",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://www.streetinsider.com/Reuters/J"
+        ]
       }
     ],
     "macro": [
@@ -453,6 +491,24 @@
         "section": "全球金融与宏观经济",
         "source_urls": [
           "https://www.reuters.com/world/china/global-markets-update-1-2026-12-24/"
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "report_path": "daily/2026/12/2026-12-26.md",
+        "title": "中国央行强调金融市场稳定",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://www.reuters.com/world/chinas-central-bank-vows-maintain-financial-market-stability-2026-12-25/"
+        ]
+      },
+      {
+        "date": "2026-12-26",
+        "report_path": "daily/2026/12/2026-12-26.md",
+        "title": "中国财政部门提出扩大2027年支出（原文未核实）",
+        "section": "全球金融与宏观经济",
+        "source_urls": [
+          "https://www.streetinsider.com/Reuters/J"
         ]
       }
     ]
