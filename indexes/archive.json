@@ -3,6 +3,20 @@
   "timezone": "Asia/Shanghai",
   "reports": [
     {
+      "date": "2026-12-26",
+      "report_path": "daily/2026/12/2026-12-26.md",
+      "status": "published",
+      "news_count": 3,
+      "topics": [
+        "ai",
+        "technology",
+        "finance",
+        "macro"
+      ],
+      "summary": "PARTIAL：美国AI芯片出口政策、中国央行及财政政策；部分原文未核实，行情缺失。",
+      "source_count": 4
+    },
+    {
       "date": "2026-12-25",
       "report_path": "daily/2026/12/2026-12-25.md",
       "status": "published",
